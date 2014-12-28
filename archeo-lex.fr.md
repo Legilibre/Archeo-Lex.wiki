@@ -4,7 +4,7 @@ Le site est hébergé sur mon serveur personel (un DreamPlug, i.e. un micro-serv
 
 L’interface web de Git est [GitList](http://gitlist.org), que je trouve assez utilisable et jolie, en plus d’être proche de celle de GitHub (elle-même jolie et utilisable).
 
-#### Structure et URLs
+##### Structure et URLs
 * [archeo-lex.fr/](http://archeo-lex.fr/) Présentation générale
 * [archeo-lex.fr/git/](http://archeo-lex.fr/git/) Présentation des codes avec une interface Git, en l’occurence GitList
   * [archeo-lex.fr/git/Code_de_la_propriété_intellectuelle](http://archeo-lex.fr/git/Code_de_la_propriété_intellectuelle) Page d’accueil d’un code
@@ -20,15 +20,15 @@ Prévu, mais un développement spécifique est requis (cf partie suivante de cet
 * [archeo-lex.fr/codes/Code_de_la_propriété_intellectuelle/2014-06-30/2014-07-01](http://archeo-lex.fr/codes/Code_de_la_propriété_intellectuelle/2014-06-30/2014-07-01) Comparaison entre deux dates
 * [archeo-lex.fr/2014-08-01/codes/Code_de_la_propriété_intellectuelle/2014-06-30/2014-07-01](http://archeo-lex.fr/2014-08-01/codes/Code_de_la_propriété_intellectuelle/2014-06-30/2014-07-01) Comparaison entre deux dates dans une livraison donnée
 
-### Questions globales sur les URLs
+##### Questions globales sur les URLs
 
 * quelles URLs utiliser pour les téléchargements Git ? archeo-lex.fr/git/_dépôt_ ou archeo-lex.fr/codes/_dépôt_ ou autre (pas de difficulté technique majeure quel que soit le choix)
 * franciser les URLs de GitList ?  (pas de difficulté technique majeure)
 * pour la lecture en ligne des dépôts Git, utiliser une adresse dédiée à un outil, genre archeo-lex.fr/gitlist/ ? comment péréniser les URLs données par cet outil ? (notamment en cas de changement d’outil)
 
-### Réflexions sur la création d’URLs adaptées
+##### Réflexions sur la création d’URLs adaptées
 
-#### Sur la structure des URLs et leur usage
+###### Sur la structure des URLs et leur usage
 
 La structure proposée ci-dessus est-elle adaptée ?
 
@@ -45,7 +45,7 @@ Questions :
 * les différents choix typographiques sont-ils adaptés ?
 * dans la gestion des dates, il peut y avoir entre 0 et 3 dates dans l’URL : lesquels ? où les placer ? (0=dernière livraison, version en vigueur ; 1=dernière livraison, version datée OU livraison datée, dernière version ; 2=dernière livraison, versions datées comparées ; 3=livraison spécifiée, versions datées comparées OU livraisons comparées, version datée spécifiée)
 
-#### Implémentation technique
+###### Implémentation technique
 
 Proposition :
 
