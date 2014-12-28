@@ -5,6 +5,7 @@ Archéo Lex importe les codes de la base LEGI dans un base de données SQLite. C
 _(ce paragraphe a été écrit avant la v2.0 et n’est pour l’instant plus à jour)_
 
 La base de données comprend deux types d’informations :
+
 1. la base LEGI en tant que donnée brute importée : tables `texte`, `section`, `article` avec diverses métadonnées ;
 2. les versions consolidées des codes tels que calculés par le programme, puisque cette information n’est pas donnée explicitement dans la base LEGI (il faut rassembler toutes les dates de consolidation mentionnées pour obtenir l’ensemble des versions consolidées) : tables `version_texte`, `version_section`.
 
