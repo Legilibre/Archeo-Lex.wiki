@@ -23,3 +23,8 @@
 * [github.com:klaussilveira/gitlist](https://github.com/klaussilveira/gitlist)
 * [github.com:Seb35/gitlist](https://github.com/Seb35/gitlist/tree/themes-fr), traduction en français
 * [nginx+Git+Git viewer](http://weininger.net/configuration-of-nginx-for-gitweb-and-git-http-backend.html) pour faire cohabiter les URLs du Git viewer et du protocole Git, avec nginx
+
+#### Légistique
+* [Guide de légistique sur Légifrance](http://legifrance.gouv.fr/Droit-francais/Guide-de-legistique), assez complet sur la légistique en droit français
+* [Guide pratique commun pour la rédaction des textes législatifs de l’Union européenne](http://eur-lex.europa.eu/techleg/index.html?locale=fr)
+* [Consolidation en droit européen](http://eur-lex.europa.eu/content/legis/avis_consolidation.html?locale=fr)
