@@ -103,11 +103,11 @@ CREATE INDEX "article_version_section_id" ON "article" ("version_section_id");
 CREATE INDEX "article_version_texte_id" ON "article" ("version_texte_id");
 ```
 
-## Schéma SQL 2.0
+## Schéma SQL 2.1
 
 ### Graphique
 
-![Schéma de la base de données 2.0](http://wiki.seb35.fr/images/thumb/1/10/BDD_Archéo_Lex_2.0.svg/622px-BDD_Archéo_Lex_2.0.svg.png)
+![Schéma de la base de données 2.0](http://wiki.seb35.fr/images/thumb/2/2d/BDD_Archéo_Lex_2.1.svg/622px-BDD_Archéo_Lex_2.1.svg.png)
 
 ### Aperçu général
 
