@@ -1,3 +1,5 @@
+Note : cette page est relativement similaire à celle de Changaco sur https://github.com/Legilibre/wiki/wiki/Format-de-la-base-LEGI-officielle, l’idéal serait de fusionner les deux pages.
+
 Cette page explique le parsement (''parsing'') de la base LEGI en vue de créer le dépôt Git, en se concentrant sur les fichiers et balises XML importantes pour réaliser cette tâche. L’exemple d’illustration sera le code de la propriété intellectuelle (CPI) dont l’identifiant est LEGITEXT000006069414.
 
 De façon générale, pour un identifiant "LEGIABCD123456789012", le fichier XML ou sous-répertoire sera accessible via le chemin "LEGI/ABCD/12/34/56/78/90/LEGIABCD123456789012[.xml]" (noter que les deux derniers chiffres n’ont pas de sous-répertoire dédié, le dernier sous-répertoire pouvant contenir jusqu’à 100 fichiers XML/sous-répertoires correspondant à ces deux derniers chiffres).
@@ -68,3 +70,7 @@ De façon générale, pour un identifiant "LEGIABCD123456789012", le fichier XML
 Pour les lois, décrets, arrêtés et autres, la structure est similaire mais généralement plus simple puisqu’il n’y a pas de sections. Les lois sont dans le dossier "legi/global/code_et_TNC_en_vigueur/TNC_en_vigueur" (abréviation de "textes non codifiés") et sont transférées dans "legi/global/code_et_TNC_non_vigueur/TNC_non_vigueur" lorsqu’elles ne sont plus en vigueur (probablement comme les codes, mais ceux-ci ont une durée de vie longue).
 
 L’espace de noms "JORFTEXT" est plus difficile à explorer : il est étalé sur les sections TNC_en_vigueur et TNC_non_vigueur, il peut contenir des objets de l’espace de noms LEGITEXT. Le sous-dossier "texte/version" peut alors contenir un ou plusieurs fichiers LEGITEXT.
+
+Noter que la base LEGI contient des erreurs, cf le programme [legi.py](https://github.com/Legilibre/legi.py), ainsi que :
+* certains articles manquents au milieu de certains textes, cf https://github.com/Legilibre/Archeo-Lex/issues/30
+* certaines loi manquent, par exemple LOI n° 2016-962 du 15 juillet 2016 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République de Guinée relatif à la coopération en matière de défense et au statut des forces (cid=JORFTEXT000032893589), à moins que ça ne soit que dans la base JORF (mais certains textes JORFTEXT sont toutefois dans la base LEGI)
