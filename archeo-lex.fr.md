@@ -1,3 +1,7 @@
+### ~ ARCHIVE ~
+
+----
+
 Le site [archeo-lex.fr](http://archeo-lex.fr) est une vitrine du programme Archéo Lex, ce dernier n’étant en soi qu’un programme de traitement qui n’est ni visuel, ni utilisable par des non-informaticiens. Ainsi, ce site rend les résultats d’Archéo Lex réellement utilisable par la communauté de l’information légale.
 
 Le site est hébergé sur mon serveur personel (un DreamPlug, i.e. un micro-serveur) derrière une ligne ADSL. S’il nécessite plus de ressources, je le déplacerai sur un vrai serveur plus puissant avec une meilleure connexion (si vous avez un bout de serveur de dispo pour le site archeo-lex.fr, je suis intéressé).
