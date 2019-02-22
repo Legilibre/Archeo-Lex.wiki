@@ -1,8 +1,12 @@
+### ~ ARCHIVE ~
+
+----
+
 Archéo Lex importe les codes de la base LEGI dans un base de données SQLite. Cette base de données SQLite permet d’avoir de pouvoir requêter facilement afin de créer les textes de loi dans les formats demandés, ainsi que de pouvoir recréer des textes déjà compilés (_reproductible data_), sous réserve d’avoir encore les textes des articles dans leur version d’alors puisqu’ils ne sont pas enregistrés pour des questions de place.
 
 ## Structure
 
-_(ce paragraphe a été écrit avant la v2.0 et n’est pour l’instant plus à jour)_
+_(ce paragraphe a été écrit avant la v2.0 et n’est plus à jour)_
 
 La base de données comprend deux types d’informations :
 
