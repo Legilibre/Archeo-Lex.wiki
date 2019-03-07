@@ -5,6 +5,7 @@ __Archéo Lex__ est le programme qui permet de transformer la base LEGI – en X
 
 ###### Ressources
 * [Ressources externes](Ressources_externes) : liste de liens centrés autour de Git et de la légistique
+* [Idées de développement](Idées_de_développement) : liste d’idées autour de Archéo Lex/légistique libre
 
 ###### Archive
 * [archeo-lex.fr](archeo-lex.fr) : sous-projet de création d’un interface web présentant les codes de loi français issus d’Archéo Lex
